@@ -1,0 +1,25 @@
+# Editor backups and swap files
+*~
+*.swp
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+uv.lock
+
+# Data and Binaries
+*.zip
+*.pdf
+*.TTF
+
+PrácticaObligatoria2.pdf
+
+# Virtual Environments (Good practice)
+.venv/
+venv/
+env/
+
+evaluar_clasificadores_OCR.py
+evaluar_resultados_test_ocr_panels.py
+lda_normal_bayes_classifier.py
